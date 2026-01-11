@@ -14,5 +14,5 @@ iframe_figures
 # но сами папки /data/interm/auxilary и /data/interm/external_pkl должны быть созданы
 /active/*
 /passive/*
-
+/draft/*
 *.docx
